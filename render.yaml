@@ -1,0 +1,30 @@
+# One-click setup on render.com: New → Blueprint → pick this repository.
+services:
+  - type: web
+    name: clubwave
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/platform/status
+    disk:
+      name: clubwave-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: DATA_DIR
+        value: /data
+      - key: PUBLIC_URL
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: TWILIO_SID
+        sync: false
+      - key: TWILIO_TOKEN
+        sync: false
+      - key: TWILIO_FROM
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
