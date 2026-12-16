@@ -4,7 +4,7 @@
   "name": "Clubwave",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
   "postCreateCommand": "npm ci",
-  "postStartCommand": "npm run build && (nohup node --no-warnings server/index.js > /tmp/clubwave.log 2>&1 &)",
+  "postStartCommand": "bash scripts/codespace-start.sh",
   "forwardPorts": [5174],
   "portsAttributes": { "5174": { "label": "Clubwave", "onAutoForward": "openBrowser" } }
 }
