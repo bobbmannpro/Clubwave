@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.6 · 2026-12-16
+
+- Code now lives in the private GitHub repo `bobbmannpro/clubwave`.
+- Added `.devcontainer/devcontainer.json` so the app runs in a GitHub Codespace with one click
+  (installs, builds, starts on port 5174). Make the port Public in the Ports tab to share the link.
+
 ## 2.1.5 · 2026-12-14
 
 **Two-tone look: a business's whole app in its own two colors and white (Cooper: two blues)**

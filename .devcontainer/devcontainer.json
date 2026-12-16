@@ -1,0 +1,10 @@
+{
+  // Lets the app run in a GitHub Codespace (Code → Codespaces → Create) with no setup:
+  // installs, builds and starts the server, then opens the app. Demo: /demo   Cooper pitch copy: /cooper
+  "name": "Clubwave",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm ci",
+  "postStartCommand": "npm run build && (nohup node --no-warnings server/index.js > /tmp/clubwave.log 2>&1 &)",
+  "forwardPorts": [5174],
+  "portsAttributes": { "5174": { "label": "Clubwave", "onAutoForward": "openBrowser" } }
+}
