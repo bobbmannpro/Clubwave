@@ -22,6 +22,8 @@ export default function Root() {
   if (path !== '/demo' && !m) applyTheme(DEFAULT_BRAND)
   if (path === '/demo') return <Business key="demo" slug="demo" nav={nav} />
   if (path === '/cooper') return <Business key="cooper" slug="cooper" nav={nav} /> // private pitch copy, not linked anywhere
+  // Static demo build (Netlify/GitHub Pages): only the demo businesses exist, and every other address opens the Cooper copy
+  if (import.meta.env.VITE_STATIC) return <Business key="cooper" slug="cooper" nav={nav} />
   if (m) return <Business key={m[1]} slug={m[1]} join={m[2]} nav={nav} />
   if (path === '/new') return <Create nav={nav} />
   if (path === '/signin') return <SignIn nav={nav} />

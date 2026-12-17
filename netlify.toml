@@ -1,0 +1,6 @@
+# Netlify builds the static demo (no server needed): the app plus its server code running in the browser.
+[build]
+  command = "npm run build:static"
+  publish = "dist-static"
+[build.environment]
+  NODE_VERSION = "22"

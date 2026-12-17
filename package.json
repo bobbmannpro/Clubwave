@@ -9,6 +9,7 @@
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",
+    "build:static": "vite build --config vite.static.config.js && node scripts/static-finish.mjs",
     "server": "node --no-warnings server/index.js",
     "web": "vite --host",
     "build": "vite build",
@@ -19,7 +20,8 @@
   },
   "dependencies": {
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "sql.js": "^1.11.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5.0.0",

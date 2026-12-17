@@ -5,3 +5,4 @@ data/
 Thumbs.db
 *.log
 .env
+dist-static/

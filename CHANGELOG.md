@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0 · 2026-12-16
+
+**Static demo: runs with no server, so it can live on Netlify (or GitHub Pages) with a normal link**
+- `npm run build:static` builds `dist-static/`: the same app, with the same server code running inside the browser
+  (`src/static/`: SQLite via sql.js, small stand-ins for Node built-ins, and a fetch hook that answers `/api/…` locally).
+- Only the made-up demo businesses exist there. Every address opens the Cooper Connect copy; `/demo` opens Lakeside.
+- Changes (bookings, lane moves) save on that device only and reset after 5 days, like the server demo.
+- `netlify.toml` tells Netlify how to build it. The real multi-business app still needs the Node server (`npm start`).
+
 ## 2.1.6 · 2026-12-16
 
 - Code now lives in the private GitHub repo `bobbmannpro/clubwave`.
